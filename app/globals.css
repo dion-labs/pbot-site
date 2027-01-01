@@ -230,7 +230,7 @@ h1 em {
   right: 0;
   bottom: 0;
   font: 11px monospace;
-  color: #727970;
+  color: #5f665c;
   letter-spacing: 1px;
 }
 .spec-strip {
@@ -246,7 +246,7 @@ h1 em {
 }
 .specs b {
   font: 11px monospace;
-  color: #757b72;
+  color: #5f665c;
   margin-right: 12px;
 }
 .section {
@@ -580,7 +580,7 @@ footer .wordmark {
 }
 .requirements span {
   font: 12px monospace;
-  color: #6e776e;
+  color: #5f665c;
 }
 .terminal {
   background: #e9e7df;
@@ -595,7 +595,7 @@ footer .wordmark {
   padding: 14px 20px;
   border-bottom: 1px solid #cccfc4;
   font: 11px monospace;
-  color: #626c61;
+  color: #5f665c;
 }
 .terminal-top button {
   font:
